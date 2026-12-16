@@ -1,0 +1,154 @@
+[
+  {
+    "t": "SecureVault — Biometric & Cryptography Suite",
+    "c": "Cybersecurity & AI",
+    "ic": "shield-check",
+    "s": "Aplikasi keamanan data berlapis dengan autentikasi multifaktor (bcrypt, biometrik wajah OpenCV LBPH, hardware dongle), enkripsi AES-GCM & RSA-2048, steganografi LSB, dan audit hash blockchain.",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "OpenCV",
+      "AES-GCM",
+      "RSA-2048",
+      "SQLite"
+    ],
+    "gh": "https://github.com/kresna0506/SecureVault-Biometric-Cryptography",
+    "a": [
+      "Login berlapis: kata sandi di-hash dengan bcrypt, lalu verifikasi wajah (OpenCV LBPH) dan hardware dongle.",
+      "Data dienkripsi dengan AES-GCM; kunci dilindungi RSA-2048.",
+      "Steganografi LSB menyembunyikan data di dalam gambar.",
+      "Setiap aktivitas dicatat dalam rantai hash ala blockchain di SQLite agar perubahan mudah terdeteksi."
+    ]
+  },
+  {
+    "t": "Smart Water Dispenser — 4-Layer IoT System",
+    "c": "Web & IoT",
+    "ic": "droplet",
+    "s": "Sistem pemantauan dan kontrol dispenser air berbasis arsitektur IoT 4 lapis yang menghubungkan sensor/aktuator dengan backend Node.js melalui protokol MQTT dan database MySQL.",
+    "tech": [
+      "IoT",
+      "MQTT",
+      "Node.js",
+      "MySQL",
+      "Embedded Systems"
+    ],
+    "gh": "https://github.com/kresna0506/Smart-Water-Dispenser-IoT",
+    "a": [
+      "Lapisan perangkat: sensor dan aktuator pada dispenser (Smart Things).",
+      "Lapisan jaringan: data dikirim lewat protokol MQTT ke broker.",
+      "Lapisan pemrosesan: worker Node.js berlangganan topik dan memproses telemetri.",
+      "Lapisan aplikasi: data tersimpan real-time di MySQL untuk pemantauan dan kontrol."
+    ]
+  },
+  {
+    "t": "Sistem Informasi Layanan Donor Darah",
+    "c": "Web & IoT",
+    "ic": "heart-pulse",
+    "s": "Platform web berbasis PHP dan MySQL untuk pengelolaan jadwal kegiatan donor darah, edukasi kesehatan, autentikasi pengguna, serta pendaftaran calon pendonor daring.",
+    "tech": [
+      "PHP Native",
+      "MySQL",
+      "HTML5",
+      "CSS3"
+    ],
+    "gh": "https://github.com/kresna0506/Projek-Web-Donor-Darah",
+    "a": [
+      "Aplikasi PHP native dengan basis data relasional MySQL.",
+      "Modul jadwal kegiatan donor dan konten edukasi kesehatan.",
+      "Autentikasi pengguna dan formulir pendaftaran calon pendonor secara daring."
+    ]
+  },
+  {
+    "t": "SPK Promosi Jabatan — Fuzzy Mamdani",
+    "c": "Cybersecurity & AI",
+    "ic": "sliders-horizontal",
+    "s": "Sistem Pendukung Keputusan berbasis Python untuk evaluasi dan pemeringkatan kelayakan promosi karyawan menggunakan Fuzzy Inference System (FIS) Mamdani dan visualisasi keanggotaan.",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Fuzzy Mamdani",
+      "Pandas",
+      "NumPy"
+    ],
+    "gh": "https://github.com/kresna0506/SPK-Promosi-Jabatan",
+    "a": [
+      "Input kriteria karyawan diubah menjadi derajat keanggotaan (fuzzifikasi).",
+      "Inferensi Mamdani dengan aturan IF-THEN menghasilkan skor kelayakan.",
+      "Defuzzifikasi dan pemeringkatan ditampilkan lewat antarmuka Streamlit beserta grafik fungsi keanggotaan."
+    ]
+  },
+  {
+    "t": "Projek Data Analisis Rain Tomorrow",
+    "c": "Cybersecurity & AI",
+    "ic": "cloud-rain",
+    "s": "Analisis data meteorologi historis (weatherAUS.csv) meliputi Exploratory Data Analysis (EDA), preprocessing, dan pemodelan klasifikasi untuk memprediksi potensi hujan esok hari.",
+    "tech": [
+      "Python",
+      "Jupyter Notebook",
+      "Scikit-Learn",
+      "Pandas"
+    ],
+    "gh": "https://github.com/kresna0506/Projek-Data-Analisis-Rain-Tomorrow",
+    "a": [
+      "EDA pada dataset weatherAUS.csv untuk memahami pola dan nilai hilang.",
+      "Preprocessing: pembersihan data dan encoding fitur.",
+      "Model klasifikasi Scikit-Learn memprediksi apakah besok akan hujan."
+    ]
+  },
+  {
+    "t": "Virtual Nature Adventure — Simulasi Alam VR",
+    "c": "UI/UX & VR",
+    "ic": "mountain",
+    "s": "Simulasi eksplorasi lanskap pegunungan 3D interaktif berbasis Virtual Reality menggunakan Unity dan XR Interaction Toolkit 3.6.1 dengan navigasi teleportasi dan interaksi objek.",
+    "tech": [
+      "Unity",
+      "C#",
+      "XR Interaction Toolkit",
+      "3D Environment"
+    ],
+    "gh": "https://github.com/kresna0506/Virtual-Nature-Adventure-VR",
+    "a": [
+      "Lanskap pegunungan 3D dibangun di Unity.",
+      "XR Interaction Toolkit 3.6.1 menangani input controller.",
+      "Pemain berpindah lewat teleportasi dan berinteraksi dengan objek di lingkungan."
+    ]
+  },
+  {
+    "t": "Explore Vredeburg Museum — UI/UX Case Study",
+    "c": "UI/UX & VR",
+    "ic": "landmark",
+    "s": "Desain aplikasi mobile panduan pengunjung Museum Benteng Vredeburg dengan fitur katalog Diorama/Minirama, narasi audio (Listen/Mute), login staf bertoken, dan asisten Ask AI.",
+    "tech": [
+      "Figma",
+      "UI/UX Design",
+      "Interactive Prototyping"
+    ],
+    "gh": "https://github.com/kresna0506/UI-UX-Guide-Vredeburg-Museum-",
+    "fg": "https://www.figma.com/proto/k6U6AgR53H9htVowWk8jNM/Aspen-Travel-App-Exploration--Mobile-App-Design--Community-?node-id=0-1&t=US6fSeIbHLchAVIy-1",
+    "a": [
+      "Katalog Diorama dan Minirama untuk menjelajah koleksi.",
+      "Narasi audio dengan kontrol Listen/Mute.",
+      "Login staf bertoken dan asisten Ask AI untuk bertanya seputar museum.",
+      "Seluruh alur dapat dicoba lewat prototipe Figma interaktif."
+    ]
+  },
+  {
+    "t": "Shopee Mobile App Redesign — HCI Study",
+    "c": "UI/UX & VR",
+    "ic": "shopping-bag",
+    "s": "Perancangan ulang antarmuka aplikasi Shopee pada mata kuliah IMK untuk mengurangi kepadatan visual beranda, memperjelas detail produk, dan menyempurnakan alur fitur Chat.",
+    "tech": [
+      "Figma",
+      "UI/UX Redesign",
+      "Design System",
+      "HCI"
+    ],
+    "gh": "https://github.com/kresna0506/UI-UX-Shopee-App-Redesign",
+    "fg": "https://www.figma.com/proto/DWwWkwvbuaxYMRM7xIOnJT/IMK---Tugas-Akhir?node-id=0-1&t=tycoymROLOUg2GY9-1",
+    "a": [
+      "Beranda disederhanakan untuk mengurangi kepadatan visual.",
+      "Halaman detail produk disusun ulang agar informasi lebih jelas.",
+      "Alur fitur Chat disempurnakan berdasarkan prinsip HCI."
+    ]
+  }
+]

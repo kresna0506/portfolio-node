@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arya Kresna — Informatics Student Portfolio</title>
+<meta name="description" content="Portofolio Arya Kresna, mahasiswa Informatika: fullstack web, keamanan kriptografi, IoT, sistem cerdas, UI/UX dan VR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] } } } };
+</script>
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; color:#475569; background:#fff; }
+  h1,h2,h3,h4 { color:#0F172A; letter-spacing:-0.02em; }
+  :focus-visible { outline:2px solid #2563EB; outline-offset:2px; border-radius:8px; }
+  .card { background:#fff; border:1px solid #E2E8F0; border-radius:1rem; }
+  .btn-primary { background:#2563EB; color:#fff; transition:background .15s; }
+  .btn-primary:hover { background:#1D4ED8; }
+  .btn-ghost { background:#fff; border:1px solid #E2E8F0; color:#0F172A; transition:background .15s; }
+  .btn-ghost:hover { background:#F8FAFC; }
+  .pill { border:1px solid #E2E8F0; background:#fff; border-radius:9999px; }
+  .tab.active { background:#0F172A; color:#fff; border-color:#0F172A; }
+  .thumb { background:linear-gradient(135deg,#EFF6FF 0%,#F8FAFC 100%); }
+  #modal.open { display:flex; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2.5">
+      <span class="w-9 h-9 rounded-lg bg-slate-900 text-white grid place-items-center font-extrabold text-sm tracking-tight">AK</span>
+      <span class="font-semibold text-slate-900">Arya Kresna</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a class="hover:text-slate-900" href="#home">Home</a>
+      <a class="hover:text-slate-900" href="#about">About</a>
+      <a class="hover:text-slate-900" href="#projects">Projects</a>
+      <a class="hover:text-slate-900" href="#skills">Skills</a>
+      <a class="hover:text-slate-900" href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn-primary hidden sm:inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold">Let's Talk <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-slate-200" aria-label="Buka menu"><i data-lucide="menu" class="w-5 h-5"></i></button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden border-t border-slate-200 bg-white px-5 py-3 text-sm font-medium">
+    <a class="block py-2" href="#home">Home</a><a class="block py-2" href="#about">About</a><a class="block py-2" href="#projects">Projects</a><a class="block py-2" href="#skills">Skills</a><a class="block py-2" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="max-w-6xl mx-auto px-5 pt-16 md:pt-24 pb-16 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <span class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 text-blue-700 text-[11px] font-semibold tracking-wider px-3 py-1.5">
+      <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span> INFORMATICS STUDENT • KERJA PRAKTIK (KP) INTERN
+    </span>
+    <h1 class="mt-6 text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold leading-[1.08]">Build secure, connected &amp; immersive digital experiences.</h1>
+    <p class="mt-6 text-lg leading-relaxed max-w-xl">Mahasiswa Informatika Semester 5 yang merancang sistem web <em>fullstack</em>, keamanan kriptografi, otomasi IoT, sistem cerdas, serta antarmuka interaktif berbasis UI/UX dan VR.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#projects" class="btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-3 font-semibold">View My Work <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      <a href="CV-Arya-Kresna.pdf" download class="btn-ghost inline-flex items-center gap-2 rounded-xl px-6 py-3 font-semibold"><i data-lucide="download" class="w-4 h-4"></i> Download CV</a>
+    </div>
+  </div>
+  <div class="relative max-w-md w-full mx-auto">
+    <div class="aspect-[4/5] rounded-3xl bg-[#F1F5F9] border border-slate-200 overflow-hidden grid place-items-center">
+      <img src="foto-profil.jpeg" alt="Foto profil Arya Kresna" class="w-full h-full object-cover" onerror="this.remove(); document.getElementById('fallback').classList.remove('hidden');">
+      <div id="fallback" class="hidden text-center">
+        <div class="w-40 h-40 mx-auto rounded-full bg-gradient-to-br from-blue-600 to-blue-400 text-white grid place-items-center text-5xl font-extrabold">AK</div>
+        <p class="mt-4 text-sm text-slate-500">Letakkan <code>foto-profil.jpeg</code> di folder yang sama.</p>
+      </div>
+    </div>
+    <div class="absolute -bottom-5 -left-3 sm:-left-8 card shadow-lg px-4 py-3 flex items-center gap-3">
+      <span class="w-10 h-10 rounded-full bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="check-circle-2" class="w-5 h-5"></i></span>
+      <span><span class="block font-bold text-slate-900 leading-tight">8+ Projects Built</span><span class="text-xs">Web, IoT, AI, VR &amp; UI/UX</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section class="max-w-6xl mx-auto px-5">
+  <div class="card grid grid-cols-2 lg:grid-cols-4 divide-slate-200 lg:divide-x">
+    <div class="p-6 flex items-center gap-4"><i data-lucide="folder-check" class="w-6 h-6 text-slate-400"></i><div><div class="text-2xl font-bold text-slate-900">8+</div><div class="text-sm">Projects Completed</div></div></div>
+    <div class="p-6 flex items-center gap-4"><i data-lucide="layers" class="w-6 h-6 text-slate-400"></i><div><div class="text-2xl font-bold text-slate-900">5+</div><div class="text-sm">Tech Domains</div></div></div>
+    <div class="p-6 flex items-center gap-4"><i data-lucide="shield-check" class="w-6 h-6 text-slate-400"></i><div><div class="text-2xl font-bold text-slate-900">4-Layer</div><div class="text-sm">IoT &amp; MFA Systems</div></div></div>
+    <div class="p-6 flex items-center gap-4"><i data-lucide="graduation-cap" class="w-6 h-6 text-slate-400"></i><div><div class="text-2xl font-bold text-slate-900">100%</div><div class="text-sm">Commitment to Learn</div></div></div>
+  </div>
+</section>
+
+<!-- ABOUT + STACK -->
+<section id="about" class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-2 gap-8">
+  <div class="card p-8 bg-[#F8FAFC]">
+    <h2 class="text-2xl font-bold flex items-center gap-1">About Me <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></h2>
+    <p class="mt-4 leading-relaxed">Mahasiswa Informatika Semester 5 yang berfokus pada pengembangan perangkat lunak secara menyeluruh (<em>end-to-end</em>), mulai dari perancangan antarmuka (UI/UX), arsitektur basis data, keamanan informasi, hingga integrasi sistem IoT. Memiliki kemampuan adaptasi teknis yang cepat, terbiasa menyelesaikan permasalahan secara terstruktur, dan siap berkontribusi dalam tim selama pelaksanaan Kerja Praktik (KP).</p>
+    <button id="readMore" class="mt-5 inline-flex items-center gap-1.5 font-semibold text-blue-600 hover:text-blue-700">Read more <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+  </div>
+  <div id="skills" class="card p-8 bg-[#F8FAFC]">
+    <h2 class="text-2xl font-bold flex items-center gap-1">Tech Stack <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></h2>
+    <div id="stack" class="mt-5 flex flex-wrap gap-2.5"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="bg-[#F8FAFC] border-y border-slate-200 py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="text-3xl font-bold flex items-center gap-1">Featured Projects <i data-lucide="chevron-right" class="w-6 h-6 text-slate-400"></i></h2>
+    <div id="tabs" class="mt-6 flex flex-wrap gap-2" role="tablist"></div>
+    <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="max-w-6xl mx-auto px-5 py-24">
+  <h2 class="text-3xl font-bold flex items-center gap-1">What I Can Help You With <i data-lucide="chevron-right" class="w-6 h-6 text-slate-400"></i></h2>
+  <div class="mt-8 grid md:grid-cols-3 gap-6">
+    <div class="card p-7"><span class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="database" class="w-6 h-6"></i></span><h3 class="mt-5 text-lg font-semibold">Fullstack Web &amp; Database</h3><p class="mt-2 text-sm leading-relaxed">Pengembangan aplikasi web responsif, perancangan skema basis data relasional (MySQL/SQLite), dan integrasi API/backend.</p></div>
+    <div class="card p-7"><span class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="shield-check" class="w-6 h-6"></i></span><h3 class="mt-5 text-lg font-semibold">Cybersecurity &amp; Intelligent Systems</h3><p class="mt-2 text-sm leading-relaxed">Implementasi enkripsi data, autentikasi multifaktor, analisis data, serta pemodelan logika fuzzy dan <em>machine learning</em>.</p></div>
+    <div class="card p-7"><span class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="glasses" class="w-6 h-6"></i></span><h3 class="mt-5 text-lg font-semibold">IoT &amp; Interactive UI/UX / VR</h3><p class="mt-2 text-sm leading-relaxed">Integrasi perangkat sensor melalui MQTT, prototipe antarmuka pengguna di Figma, hingga simulasi 3D interaktif berbasis Unity.</p></div>
+  </div>
+</section>
+
+<!-- DEEP DIVES -->
+<section class="max-w-6xl mx-auto px-5 pb-24">
+  <h2 class="text-3xl font-bold flex items-center gap-1">Project Highlights &amp; Deep Dives <i data-lucide="chevron-right" class="w-6 h-6 text-slate-400"></i></h2>
+  <div id="dives" class="mt-8 grid md:grid-cols-3 gap-6"></div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="max-w-6xl mx-auto px-5 pb-24">
+  <div class="rounded-3xl border border-slate-200 p-8 md:p-14 flex flex-col md:flex-row md:items-center justify-between gap-8" style="background:linear-gradient(120deg,#F8FAFC 0%,#EFF6FF 100%)">
+    <div class="max-w-xl">
+      <h2 class="text-3xl md:text-4xl font-bold leading-tight">Let's build something amazing together.</h2>
+      <p class="mt-4">Terbuka untuk diskusi, kolaborasi proyek, dan peluang di bidang teknologi. Mari berdiskusi.</p>
+    </div>
+    <div class="flex items-center gap-3">
+      <svg class="hidden md:block w-20 h-16 text-blue-300" viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8c30-10 62 6 56 36"/><path d="M50 36l12 10 10-12"/></svg>
+      <button id="connectBtn" type="button" class="btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-semibold whitespace-nowrap">Let's Connect <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid md:grid-cols-3 gap-6 items-center text-sm">
+    <a href="#home" class="flex items-center gap-2.5"><span class="w-8 h-8 rounded-lg bg-slate-900 text-white grid place-items-center font-extrabold text-xs">AK</span><span class="font-semibold text-slate-900">Arya Kresna</span></a>
+    <div class="flex flex-wrap md:justify-center gap-x-5 gap-y-2 font-medium">
+      <a class="hover:text-slate-900" href="#about">About</a><a class="hover:text-slate-900" href="#projects">Projects</a>
+      <a class="hover:text-slate-900" href="https://github.com/kresna0506" target="_blank" rel="noopener">GitHub</a>
+      <a class="hover:text-slate-900" href="mailto:kresna2805@gmail.com">Email</a>
+      <a class="hover:text-slate-900" href="https://www.linkedin.com/in/arya-kresna-diandra-putra-7048a0456/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="md:text-right">© 2026 Arya Kresna. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="bg-white rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-7 shadow-2xl">
+    <div class="flex items-start justify-between gap-4">
+      <h3 id="mTitle" class="text-xl font-bold"></h3>
+      <button id="mClose" class="p-1.5 rounded-lg hover:bg-slate-100" aria-label="Tutup"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div id="mBody" class="mt-4 text-sm leading-relaxed space-y-3"></div>
+  </div>
+</div>
+
+<script>
+const STACK = [["Python","code-2"],["PHP","file-code"],["C#","hash"],["Node.js","server"],["MySQL","database"],["Unity VR","glasses"],["AES / RSA","lock"],["Fuzzy Logic","sliders-horizontal"],["MQTT","radio-tower"],["Figma","figma"]];
+
+const CATS = ["All","Web & IoT","Cybersecurity & AI","UI/UX & VR"];
+
+let P = [
+ {t:"SecureVault — Biometric & Cryptography Suite",c:"Cybersecurity & AI",ic:"shield-check",
+  s:"Aplikasi keamanan data berlapis dengan autentikasi multifaktor (bcrypt, biometrik wajah OpenCV LBPH, hardware dongle), enkripsi AES-GCM & RSA-2048, steganografi LSB, dan audit hash blockchain.",
+  tech:["Python","Streamlit","OpenCV","AES-GCM","RSA-2048","SQLite"],gh:"https://github.com/kresna0506/SecureVault-Biometric-Cryptography",
+  a:["Login berlapis: kata sandi di-hash dengan bcrypt, lalu verifikasi wajah (OpenCV LBPH) dan hardware dongle.","Data dienkripsi dengan AES-GCM; kunci dilindungi RSA-2048.","Steganografi LSB menyembunyikan data di dalam gambar.","Setiap aktivitas dicatat dalam rantai hash ala blockchain di SQLite agar perubahan mudah terdeteksi."]},
+ {t:"Smart Water Dispenser — 4-Layer IoT System",c:"Web & IoT",ic:"droplet",
+  s:"Sistem pemantauan dan kontrol dispenser air berbasis arsitektur IoT 4 lapis yang menghubungkan sensor/aktuator dengan backend Node.js melalui protokol MQTT dan database MySQL.",
+  tech:["IoT","MQTT","Node.js","MySQL","Embedded Systems"],gh:"https://github.com/kresna0506/Smart-Water-Dispenser-IoT",
+  a:["Lapisan perangkat: sensor dan aktuator pada dispenser (Smart Things).","Lapisan jaringan: data dikirim lewat protokol MQTT ke broker.","Lapisan pemrosesan: worker Node.js berlangganan topik dan memproses telemetri.","Lapisan aplikasi: data tersimpan real-time di MySQL untuk pemantauan dan kontrol."]},
+ {t:"Sistem Informasi Layanan Donor Darah",c:"Web & IoT",ic:"heart-pulse",
+  s:"Platform web berbasis PHP dan MySQL untuk pengelolaan jadwal kegiatan donor darah, edukasi kesehatan, autentikasi pengguna, serta pendaftaran calon pendonor daring.",
+  tech:["PHP Native","MySQL","HTML5","CSS3"],gh:"https://github.com/kresna0506/Projek-Web-Donor-Darah",
+  a:["Aplikasi PHP native dengan basis data relasional MySQL.","Modul jadwal kegiatan donor dan konten edukasi kesehatan.","Autentikasi pengguna dan formulir pendaftaran calon pendonor secara daring."]},
+ {t:"SPK Promosi Jabatan — Fuzzy Mamdani",c:"Cybersecurity & AI",ic:"sliders-horizontal",
+  s:"Sistem Pendukung Keputusan berbasis Python untuk evaluasi dan pemeringkatan kelayakan promosi karyawan menggunakan Fuzzy Inference System (FIS) Mamdani dan visualisasi keanggotaan.",
+  tech:["Python","Streamlit","Fuzzy Mamdani","Pandas","NumPy"],gh:"https://github.com/kresna0506/SPK-Promosi-Jabatan",
+  a:["Input kriteria karyawan diubah menjadi derajat keanggotaan (fuzzifikasi).","Inferensi Mamdani dengan aturan IF-THEN menghasilkan skor kelayakan.","Defuzzifikasi dan pemeringkatan ditampilkan lewat antarmuka Streamlit beserta grafik fungsi keanggotaan."]},
+ {t:"Projek Data Analisis Rain Tomorrow",c:"Cybersecurity & AI",ic:"cloud-rain",
+  s:"Analisis data meteorologi historis (weatherAUS.csv) meliputi Exploratory Data Analysis (EDA), preprocessing, dan pemodelan klasifikasi untuk memprediksi potensi hujan esok hari.",
+  tech:["Python","Jupyter Notebook","Scikit-Learn","Pandas"],gh:"https://github.com/kresna0506/Projek-Data-Analisis-Rain-Tomorrow",
+  a:["EDA pada dataset weatherAUS.csv untuk memahami pola dan nilai hilang.","Preprocessing: pembersihan data dan encoding fitur.","Model klasifikasi Scikit-Learn memprediksi apakah besok akan hujan."]},
+ {t:"Virtual Nature Adventure — Simulasi Alam VR",c:"UI/UX & VR",ic:"mountain",
+  s:"Simulasi eksplorasi lanskap pegunungan 3D interaktif berbasis Virtual Reality menggunakan Unity dan XR Interaction Toolkit 3.6.1 dengan navigasi teleportasi dan interaksi objek.",
+  tech:["Unity","C#","XR Interaction Toolkit","3D Environment"],gh:"https://github.com/kresna0506/Virtual-Nature-Adventure-VR",
+  a:["Lanskap pegunungan 3D dibangun di Unity.","XR Interaction Toolkit 3.6.1 menangani input controller.","Pemain berpindah lewat teleportasi dan berinteraksi dengan objek di lingkungan."]},
+ {t:"Explore Vredeburg Museum — UI/UX Case Study",c:"UI/UX & VR",ic:"landmark",
+  s:"Desain aplikasi mobile panduan pengunjung Museum Benteng Vredeburg dengan fitur katalog Diorama/Minirama, narasi audio (Listen/Mute), login staf bertoken, dan asisten Ask AI.",
+  tech:["Figma","UI/UX Design","Interactive Prototyping"],gh:"https://github.com/kresna0506/UI-UX-Guide-Vredeburg-Museum-",
+  fg:"https://www.figma.com/proto/k6U6AgR53H9htVowWk8jNM/Aspen-Travel-App-Exploration--Mobile-App-Design--Community-?node-id=0-1&t=US6fSeIbHLchAVIy-1",
+  a:["Katalog Diorama dan Minirama untuk menjelajah koleksi.","Narasi audio dengan kontrol Listen/Mute.","Login staf bertoken dan asisten Ask AI untuk bertanya seputar museum.","Seluruh alur dapat dicoba lewat prototipe Figma interaktif."]},
+ {t:"Shopee Mobile App Redesign — HCI Study",c:"UI/UX & VR",ic:"shopping-bag",
+  s:"Perancangan ulang antarmuka aplikasi Shopee pada mata kuliah IMK untuk mengurangi kepadatan visual beranda, memperjelas detail produk, dan menyempurnakan alur fitur Chat.",
+  tech:["Figma","UI/UX Redesign","Design System","HCI"],gh:"https://github.com/kresna0506/UI-UX-Shopee-App-Redesign",
+  fg:"https://www.figma.com/proto/DWwWkwvbuaxYMRM7xIOnJT/IMK---Tugas-Akhir?node-id=0-1&t=tycoymROLOUg2GY9-1",
+  a:["Beranda disederhanakan untuk mengurangi kepadatan visual.","Halaman detail produk disusun ulang agar informasi lebih jelas.","Alur fitur Chat disempurnakan berdasarkan prinsip HCI."]}
+];
+
+const D = [
+ {t:"SecureVault Cryptographic Architecture",ic:"lock-keyhole",s:"Kombinasi autentikasi biometrik LBPH, hardware dongle, AES-GCM, RSA-2048, dan rantai hash integritas.",
+  a:["Faktor autentikasi: sesuatu yang diketahui (kata sandi bcrypt), sesuatu yang dimiliki (hardware dongle), dan sesuatu yang melekat (wajah via OpenCV LBPH).","AES-GCM memberi kerahasiaan sekaligus integritas data; RSA-2048 melindungi kunci.","Rantai hash menautkan tiap catatan audit dengan hash catatan sebelumnya, sehingga manipulasi riwayat dapat diketahui."]},
+ {t:"4-Layer Smart Water Dispenser IoT",ic:"waves",s:"Alur telemetri dari Smart Things menuju broker MQTT, Node.js worker, hingga penyimpanan real-time MySQL.",
+  a:["Smart Things (sensor dan aktuator) mempublikasikan data ke broker MQTT.","Node.js worker berlangganan topik, memvalidasi, dan memproses pesan.","Hasilnya disimpan di MySQL secara real-time; perintah kontrol dapat dikirim balik ke perangkat melalui MQTT."]},
+ {t:"Immersive Terrain & Locomotion in VR",ic:"mountain-snow",s:"Optimasi lanskap pegunungan berlapis dan mekanik interaksi controller/hand-tracking pada Unity XR.",
+  a:["Lanskap pegunungan dibuat berlapis agar tetap ringan dijalankan di perangkat VR.","Locomotion memakai teleportasi untuk mengurangi rasa mual (motion sickness).","Interaksi objek lewat controller atau hand-tracking dengan XR Interaction Toolkit."]}
+];
+
+const $ = (s) => document.querySelector(s);
+const li = (arr) => '<ul class="list-disc pl-5 space-y-1.5">' + arr.map(x => '<li>' + x + '</li>').join('') + '</ul>';
+
+function openModal(title, html) {
+  $('#mTitle').textContent = title;
+  $('#mBody').innerHTML = html;
+  $('#modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  lucide.createIcons();
+  $('#mClose').focus();
+}
+function closeModal() { $('#modal').classList.remove('open'); document.body.style.overflow = ''; }
+
+// Tech stack
+$('#stack').innerHTML = STACK.map(([n, i]) =>
+  `<span class="pill inline-flex items-center gap-2 px-3.5 py-2 text-sm font-medium text-slate-700"><i data-lucide="${i}" class="w-4 h-4 text-blue-600"></i>${n}</span>`).join('');
+
+// Filter tabs
+let active = "All";
+function renderTabs() {
+  $('#tabs').innerHTML = CATS.map(c => {
+    const n = c === "All" ? P.length : P.filter(p => p.c === c).length;
+    const label = c === "All" ? `All (${n})` : c;
+    return `<button role="tab" aria-selected="${c === active}" data-c="${c}" class="tab pill px-4 py-2 text-sm font-medium ${c === active ? 'active' : 'hover:bg-white'}">${label}</button>`;
+  }).join('');
+}
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  active = b.dataset.c; renderTabs(); renderGrid();
+});
+
+// Project grid
+function renderGrid() {
+  $('#grid').innerHTML = P.map((p, i) => ({p, i})).filter(({p}) => active === "All" || p.c === active).map(({p, i}) => `
+    <article class="card overflow-hidden flex flex-col">
+      <div class="thumb h-40 grid place-items-center border-b border-slate-200">
+        <div class="w-44 bg-white rounded-xl border border-slate-200 shadow-sm p-3">
+          <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="${p.ic}" class="w-4 h-4"></i></span><span class="h-2 w-16 rounded bg-slate-200"></span></div>
+          <div class="mt-3 h-2 rounded bg-slate-100"></div><div class="mt-1.5 h-2 w-3/4 rounded bg-slate-100"></div>
+        </div>
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <h3 class="font-semibold text-lg leading-snug">${p.t}</h3>
+        <p class="mt-2 text-sm leading-relaxed line-clamp-2" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${p.s}</p>
+        <div class="mt-4 flex flex-wrap gap-1.5">${p.tech.map(t => `<span class="rounded-md bg-slate-100 text-slate-600 text-xs px-2 py-1">${t}</span>`).join('')}</div>
+        <div class="mt-auto pt-5 flex items-center justify-between">
+          <button data-p="${i}" class="detail font-semibold text-sm text-blue-600 hover:text-blue-700 inline-flex items-center gap-1">Detail Arsitektur <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+          <div class="flex items-center gap-1">
+            <a href="${p.gh}" target="_blank" rel="noopener" aria-label="GitHub ${p.t}" class="p-2 rounded-lg hover:bg-slate-100 text-slate-600"><i data-lucide="github" class="w-4 h-4"></i></a>
+            ${p.fg ? `<a href="${p.fg}" target="_blank" rel="noopener" aria-label="Live Prototype ${p.t}" title="Live Prototype" class="p-2 rounded-lg hover:bg-slate-100 text-blue-600"><i data-lucide="external-link" class="w-4 h-4"></i></a>` : ''}
+          </div>
+        </div>
+      </div>
+    </article>`).join('');
+  lucide.createIcons();
+}
+$('#grid').addEventListener('click', e => {
+  const b = e.target.closest('.detail'); if (!b) return;
+  const p = P[+b.dataset.p];
+  openModal(p.t, `<p>${p.s}</p><h4 class="font-semibold text-slate-900 pt-2">Gambaran sistem</h4>${li(p.a)}
+    <div class="flex flex-wrap gap-1.5 pt-2">${p.tech.map(t => `<span class="rounded-md bg-slate-100 text-slate-600 text-xs px-2 py-1">${t}</span>`).join('')}</div>
+    <div class="flex flex-wrap gap-3 pt-3"><a href="${p.gh}" target="_blank" rel="noopener" class="btn-ghost inline-flex items-center gap-2 rounded-xl px-4 py-2 font-semibold"><i data-lucide="github" class="w-4 h-4"></i> GitHub</a>
+    ${p.fg ? `<a href="${p.fg}" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 rounded-xl px-4 py-2 font-semibold"><i data-lucide="external-link" class="w-4 h-4"></i> Live Prototype</a>` : ''}</div>`);
+});
+
+// Deep dives
+$('#dives').innerHTML = D.map((d, i) => `
+  <div class="card p-7 flex flex-col">
+    <span class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 grid place-items-center"><i data-lucide="${d.ic}" class="w-6 h-6"></i></span>
+    <h3 class="mt-5 text-lg font-semibold">${d.t}</h3>
+    <p class="mt-2 text-sm leading-relaxed">${d.s}</p>
+    <button data-d="${i}" class="dive mt-auto pt-5 self-start font-semibold text-sm text-blue-600 hover:text-blue-700 inline-flex items-center gap-1">Read case study <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+  </div>`).join('');
+$('#dives').addEventListener('click', e => {
+  const b = e.target.closest('.dive'); if (!b) return;
+  const d = D[+b.dataset.d];
+  openModal(d.t, `<p>${d.s}</p>${li(d.a)}`);
+});
+
+// About modal
+$('#readMore').addEventListener('click', () => openModal("Arya Kresna — Profil Lengkap", `
+  <p>Saya merupakan mahasiswa aktif Program Studi Informatika Semester 5 yang sedang mempersiapkan diri untuk melaksanakan Kerja Praktik (KP). Selama masa perkuliahan, saya mengembangkan berbagai proyek perangkat lunak dengan fokus pada keamanan sistem, konektivitas data, dan kenyamanan antarmuka pengguna.</p>
+  ${li([
+    "<b>Fullstack Web:</b> Pengembangan aplikasi menggunakan PHP, Node.js, MySQL/SQLite, serta integrasi API.",
+    "<b>Keamanan Informasi:</b> Implementasi enkripsi AES/RSA, autentikasi multifaktor, dan steganografi.",
+    "<b>Sistem Cerdas:</b> Pemodelan logika fuzzy Mamdani dan klasifikasi machine learning menggunakan Scikit-Learn.",
+    "<b>Internet of Things (IoT):</b> Perancangan arsitektur 4 lapis dengan protokol MQTT dan backend Node.js.",
+    "<b>UI/UX &amp; VR:</b> Perancangan prototipe interaktif di Figma serta simulasi 3D berbasis Unity."
+  ])}
+  <p>Saya memiliki ketertarikan tinggi untuk menerapkan keahlian tersebut di lingkungan industri yang sesungguhnya serta siap mempelajari standar maupun teknologi baru yang digunakan oleh tim perusahaan.</p>`));
+
+// Connect options modal
+const MAIL = "kresna2805@gmail.com";
+const WA = "6282220064428";
+const LI = "https://www.linkedin.com/in/arya-kresna-diandra-putra-7048a0456/";
+$('#connectBtn').addEventListener('click', () => {
+  const mail = `mailto:${MAIL}?subject=${encodeURIComponent("Diskusi / Kolaborasi Proyek")}&body=${encodeURIComponent("Halo Arya,\n\nSaya melihat portofolio Anda dan ingin berdiskusi mengenai ")}`;
+  const wa = `https://wa.me/${WA}?text=${encodeURIComponent("Halo Arya, saya melihat portofolio Anda dan ingin berdiskusi mengenai kolaborasi proyek teknologi.")}`;
+  const row = (href, icon, title, sub, ext) => `
+    <a href="${href}" ${ext ? 'target="_blank" rel="noopener"' : ''} class="flex items-center gap-4 rounded-xl border border-slate-200 p-4 hover:bg-slate-50">
+      <span class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 grid place-items-center shrink-0"><i data-lucide="${icon}" class="w-5 h-5"></i></span>
+      <span class="flex-1"><span class="block font-semibold text-slate-900">${title}</span><span class="text-xs">${sub}</span></span>
+      <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400"></i>
+    </a>`;
+  openModal("Let's connect", `<p>Pilih cara yang paling nyaman untuk Anda.</p>
+    <div class="space-y-3 pt-1">
+      ${row(mail, "mail", "Email", MAIL, false)}
+      ${row(LI, "linkedin", "LinkedIn", "Terhubung secara profesional", true)}
+      ${row(wa, "message-circle", "WhatsApp", "Chat langsung, +62 822-2006-4428", true)}
+    </div>`);
+});
+
+// Events
+$('#mClose').addEventListener('click', closeModal);
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+$('#menuBtn').addEventListener('click', () => $('#mobileNav').classList.toggle('hidden'));
+$('#mobileNav').addEventListener('click', e => { if (e.target.tagName === 'A') $('#mobileNav').classList.add('hidden'); });
+
+renderTabs(); renderGrid(); lucide.createIcons();
+
+// Ambil data proyek dari server Node.js; jika gagal, data bawaan di atas tetap dipakai.
+fetch('/api/projects').then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+  if (Array.isArray(d) && d.length) { P = d; renderTabs(); renderGrid(); }
+}).catch(() => {});
+</script>
+</body>
+</html>
